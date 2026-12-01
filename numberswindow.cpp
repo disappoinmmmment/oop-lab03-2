@@ -37,6 +37,7 @@ NumbersWindow::NumbersWindow(NumbersModel &model, QWidget *parent)
         spin->setRange(model.minimum(), model.maximum());
         spin->setKeyboardTracking(false);
         slider->setRange(model.minimum(), model.maximum());
+        slider->setTracking(false); // Применяем значение после отпускания ползунка.
 
         const int row = static_cast<int>(i) + 1;
         layout->addWidget(new QLabel(label, this), row, 0);
